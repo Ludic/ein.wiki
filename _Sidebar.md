@@ -1,1 +1,1 @@
-![](http://i.imgur.com/87JextJ.jpg)
+![](http://vignette1.wikia.nocookie.net/cowboybebop/images/c/cd/6_Ein1.png/revision/latest?cb=20091209161501)
